@@ -1,0 +1,131 @@
+A Manifesto of the United Nodes
+
+The internet is considered a part of life. Everyone, more or less,
+expresses their thoughts on it and looks for things they are interested
+in or need.
+
+But there's another side. Something that isn't fully known to the public
+is happening: the state apparatus is watching you and every word you
+speak. Even though the 2013 Snowden incident has made the public much
+more wary of state-level censorship, there will always be unexpected
+ways to censor all speech.
+
+Besides that, there's another problem. If you are asked, "What social
+apps do you usually use?" your answer will probably be Twitter, Facebook,
+YouTube, Discord, etc. Maybe you already see the problem: they are all
+big platforms maintained by companies. When you post something against
+the rules, you will be warned, and your account will even be suspended.
+This means someone is watching your every move.
+
+When people ask, they take out their privacy policy as the answer. Does
+it really work? Of course not. Just think: if the FBI wants to get some
+data from them to investigate, will they refuse? The answer is obvious:
+they won't, and they will even comply. Privacy is nothing in their eyes,
+and they only care about their own interests.
+
+Before solving this problem, know who you are. Any network has its
+smallest and indivisible unit: a Node. In more detail, any standalone
+unit in a network is called a Node. You, a user, are a Node. A machine
+that can run by itself is also a Node. The way of passing information
+between two or more Nodes is called a connection. A connection has
+nothing to do with the way it is built or the form the information is
+sent in. A connection cannot exist apart from Nodes, nor can it create a
+new Node by itself.
+
+Nodes and connections make up the network together. But look: Nodes are
+collapsing into each other, forming bigger ones. Nodes stripped of the
+right to exist independently become simple users, running under rules
+made by others and connecting without full freedom. There may be
+millions of former Nodes inside a SuperNode, and their control will
+always belong to very few people. This is today's internet.
+
+True decentralization cannot rely on platforms, and we should be
+ourselves. In this kind of network, there is no need for consensus. Each
+Node only needs to do its own thing. Forking is meaningless because
+connections between Nodes don't build an overall structure. After all,
+we don't know each other's identities. A network is a loose collective
+made up of a certain number of Nodes connected to each other. Using a
+blockchain or other global consensus mechanisms destroys the free will
+of Nodes.
+
+Each Node has the right to freely choose its own actions, including, but
+not limited to, how to connect with other Nodes, where to send
+information, and how to respond to other Nodes. We use encryption and
+traffic obfuscation so that each Node doesn't know the exact identities
+of others, while still knowing they really exist. There is no trust
+between strangers, and trust is not reliable at all.
+
+When you have enough evidence, such as a signature that cannot be forged,
+will you still say, "I guarantee it's not wrong"? Even if you say it,
+will others believe you? If a kind of communication is based on trust
+between people, it will be very fragile. Attackers only need a little
+social engineering to easily break this kind of communication. Humans
+can lie, but numbers can't, unless someone uses them to implant
+backdoors into algorithms.
+
+This is also why we remain skeptical of official algorithm standards. We
+will run an independent audit on every algorithm to make sure it really
+has no maliciously built constants or structures. The NSA once did such
+shady things, which made the cryptography community very angry and made
+us more wary of the security of encryption algorithms themselves. A
+truly secure encryption algorithm ensures that only the sender and
+receiver can know the message's content and that no third party will
+know unless one of them chooses to make it public.
+
+Of course, reliable encryption algorithms are not enough. Over the past
+decade or so, a group of people has tried to build a so-called
+"decentralized" network with cryptography. Web3 has appeared:
+blockchains, global ledgers, smart contracts, and cryptocurrencies.
+These things just bring the real-world gap between the rich and the poor
+onto the internet. Early investors bought cryptocurrencies when they
+were cheap enough and made huge profits when their prices shot up;
+speculators used their own capital to trade, whether going long or going
+short, only for their own real-world interests.
+
+Class division still exists in these networks. There are usually two
+types of consensus mechanisms for blockchains: Proof of Work (PoW) and
+Proof of Stake (PoS). PoW works by calculating huge numbers of hashes to
+earn cryptocurrency and maintain the network. Doing this requires enough
+machines, and running enough machines requires enough computing power.
+This computing power needs electricity, and the cost of electricity
+depends on your funds. PoS involves earning new tokens by staking
+existing ones, which is purely a rich man's game.
+
+There, if you don't have money, you can only be a nobody. We must build
+a form of network that is completely free from real capital. This
+network should be equal, anonymous, autonomous, and censorship-resistant.
+In this loose collective, the sovereignty of the Node must always stand
+above global consensus. No majority here can take away your right to
+speak, and no rules can take away your freedom to connect or disconnect.
+
+Using a single structure is not feasible, and doing so will only make
+the whole network fragile. Censors only need to find patterns in the
+packet format to expose all the Nodes and may even exploit the people
+who made the protocol. We stick to the principle of being
+protocol-independent. Any protocol is temporary, and Nodes should be
+able to exchange information through any available channels agreed upon
+by both sides.
+
+We must also write our own software and protocol standards and cannot
+depend on any commercial, closed-source infrastructure. All our code and
+documents will be placed in the public domain without reservation, and
+anyone can use and redistribute them at will. Viral software licenses
+are a vicious threat. They restrict the right to use software freely. We
+will never use copyleft as an excuse to restrict the rights of Nodes. We
+must also watch out for vulnerabilities and even backdoors in other
+software and make all code completely transparent so it can be fully
+examined and improved.
+
+However, code doesn't necessarily explain itself to everyone. Knowledge
+is very important. We are committed to making everyone understand the
+principles behind software and algorithms. Today's internet doesn't just
+have capital division -- a few so-called "experts" also hide how
+networks work behind jargon, and ordinary people can only use networks
+blindly and walk into their carefully laid traps. Knowledge is more
+important than wealth. Only when every Node understands how to encrypt
+and route can "independence" avoid becoming empty talk.
+
+Those before us have only used various theories to explain why the
+internet became what it is today, but the point is to change it. This is
+our mission. You don't need to ask for anyone's permission, because now
+is the time.
